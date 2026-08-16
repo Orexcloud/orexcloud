@@ -4,6 +4,13 @@ I'm an AWS Certified Solutions Architect – Associate, currently refreshing and
 
 My focus is on AWS infrastructure, Linux, networking, monitoring and troubleshooting. I'm using GitHub to document practical labs and the problems I work through along the way.
 
+### Certification
+
+**AWS Certified Solutions Architect – Associate**
+
+[Verify certification on Credly](https://www.credly.com/badges/97b2eb31-000d-418b-92e2-1054cc78abfc/public_url)
+
+
 ### Currently working with
 
 * AWS — EC2, VPC, IAM, CloudWatch, S3
